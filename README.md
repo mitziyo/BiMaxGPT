@@ -1,2 +1,2 @@
 # BiMaxGPT
-This is MiMax Ai for health and fitness chatbot
+This is BiMax Ai for health and fitness chatbot
